@@ -107,6 +107,7 @@ University of Virginia
 
 ## Excellent Class Project Examples - Past EDA and Dataviz Students
 
+* [Diabetic Patient Readmission — Exploratory Data Analysis](https://github.com/nsharifzadeh/exp-data-analysis-and-visual-final-proj) - Work done by student Nami Sharifzadeh (Summer 2026)
 * [Credit Card Fraud Detection: An Exploratory Data Analysis](https://github.com/kingsleeey/credit-card-fraud-eda-r) - Work done by student Kingsley Egei (Spring 2026)
 * [E-Commerce-Purchase-Conversion-Analysis](https://github.com/lzsst1220/-E-Commerce-Purchase-Conversion-Analysis) - Work done by student Shuotong Li (Spring 2026)
 
