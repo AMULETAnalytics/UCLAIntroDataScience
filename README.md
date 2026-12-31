@@ -6,6 +6,7 @@ throughout the course. Past students are always welcome!
 
 ## Supplemental Resources - Data Science
 
+* [The Prompt Engineering Toolkit Every Data Scientist Needs in 2026](https://www.kdnuggets.com/the-prompt-engineering-toolkit-every-data-scientist-needs-in-2026) - Useful tips for data scientists using LLMs
 * [UVA Data Points: a podcast exploring the world of data science](https://uvadatapoints.castos.com/) - Cool podcast from School of Data Science,
 University of Virginia
 * [Data Scientist vs Machine Learning Engineer](https://www.wallaroo.ai/blog/data-scientist-vs-machine-learning-engineer) - A great distinction!
