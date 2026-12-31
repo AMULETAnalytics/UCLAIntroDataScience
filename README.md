@@ -66,7 +66,7 @@ University of Virginia
 * [Intro to Python Programming](https://www.kaggle.com/learn/intro-to-programming) - Kaggle course on very basics of Python language
 * [An Introduction to Statistical Learning: with Applications in R... with Python!](https://botlnec.github.io/islp/) - Solutions to ISL exercises in Python
 * [Python Programming Tutorials](https://pythonprogramming.net/) - Many tutorial resources for Python coding for data science and machine learning
-* [Talk Python](https://talkpython.fm/) - A podcast on Python and related technologies
+* [Talk Python To Me](https://talkpython.fm/) - A podcast on Python and related technologies
 
 ## Supplemental Resources - Mathematics
 
