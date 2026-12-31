@@ -13,7 +13,7 @@ University of Virginia
 * [Data Is An Art, Not Just A Science—And Storytelling Is The Key](https://shopifyengineering.myshopify.com/blogs/engineering/data-storytelling-shopify) - Data storytelling is key to successful data science
 * [What Is Causal Inference? An Introduction for Data Scientists](https://www.oreilly.com/radar/what-is-causal-inference/) - A great intro to this growing area
 * [All my opendatascience.com articles](https://opendatascience.com/user/danielgutierrez/) - Many article keeping pace with the field of data science
-* [Google Dataset Search](https://toolbox.google.com/datasetsearch) - NEW! Resource for data scientists
+* [Google Dataset Search](https://toolbox.google.com/datasetsearch) - Useful resource for data scientists
 * [The Importance of SQL in Practicing Data Science](https://www.bbntimes.com/en/technology/the-importance-of-sql-in-practicing-data-science) - Reinforcing my advice in class!
 * [What is Data Science 'Impostor Syndrome'?](https://studyonline.unsw.edu.au/blog/what-is-data-science-impostor-syndrome) - Avoid the fear of what you don't know
 * [6 Reasons Why Data Science Projects Fail](https://opendatascience.com/6-reasons-why-data-science-projects-fail/) - A report from down in the trenches.
