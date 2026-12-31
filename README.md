@@ -16,8 +16,8 @@ University of Virginia
 * [Google Dataset Search](https://toolbox.google.com/datasetsearch) - Useful resource for data scientists
 * [The Importance of SQL in Practicing Data Science](https://www.bbntimes.com/en/technology/the-importance-of-sql-in-practicing-data-science) - Reinforcing my advice in class!
 * [What is Data Science 'Impostor Syndrome'?](https://studyonline.unsw.edu.au/blog/what-is-data-science-impostor-syndrome) - Avoid the fear of what you don't know
-* [6 Reasons Why Data Science Projects Fail](https://opendatascience.com/6-reasons-why-data-science-projects-fail/) - A report from down in the trenches.
-* [The Difference Between Data Scientists and Data Engineers](https://opendatascience.com/the-difference-between-data-scientists-and-data-engineers/) - A guide to becoming a unicorn.
+* [6 Reasons Why Data Science Projects Fail](https://opendatascience.com/6-reasons-why-data-science-projects-fail/) - My report from down in the trenches.
+* [The Difference Between Data Scientists and Data Engineers](https://opendatascience.com/the-difference-between-data-scientists-and-data-engineers/) - My guide to becoming a unicorn.
 
 ## Supplemental Resources - Machine Learning
 
